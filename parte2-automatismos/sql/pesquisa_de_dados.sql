@@ -59,6 +59,6 @@ CREATE VIEW V1 AS SELECT nome, COUNT(*), AVG(nota_final), (SELECT AVG(nota_final
 /*  V2. Crie uma view que mostre a média das notas fiais de estágio de
         cada empresa, agrupadas por empresa e curso.                     */
 
-CREATE VIEW V2 AS SELECT frima, designacao, AVG(nota_final) FROM empresa, curso, estagio, aluno, turma
+CREATE VIEW V2 AS SELECT firma, designacao, AVG(nota_final) FROM empresa, curso, estagio, aluno, turma
 WHERE empresa_id = estabelecimento_empresa_id AND estagio.aluno_id = aluno.utilizador_id AND aluno.turma_id = turma.turma_id AND turma.curso_id = curso.curso_id
 GROUP BY empresa_id, curso.curso_id;
