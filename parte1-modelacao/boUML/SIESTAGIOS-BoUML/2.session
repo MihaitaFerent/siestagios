@@ -1,0 +1,38 @@
+window_sizes 1920 991 320 1594 937 0
+
+diagrams
+  active  classdiagram_ref 128002 // siestagios
+    2012 1079 56 A0 26 0
+end
+show_stereotypes
+selected 
+package_ref 129 // BD
+open
+  attribute_ref 128258 // password
+  attribute_ref 128642 // id_utilizador
+  classrelation_ref 128002 // <generalisation>
+  class_ref 128258 // Formador
+  class_ref 128386 // Administrativo
+  class_ref 128514 // Turma
+  attribute_ref 129410 // codigo
+  attribute_ref 129282 // designacao
+  class_ref 128770 // Estagio
+  class_ref 128898 // Estabelecimento
+  attribute_ref 131586 // moradaSede
+  class_ref 129154 // ramoDeAtividade
+  class_ref 129410 // Produto
+  class_ref 129666 // Responsavel
+  class_ref 129794 // Ano
+  class_ref 129922 // Disponibilidade
+  class_ref 136450 // Localidade
+  class_ref 142978 // MediaEstabelecimento
+  class_ref 149506 // Zona
+  class_ref 149634 // Transporte
+  class_ref 149762 // Linha
+  class_ref 149890 // MeioDeTransporte
+  class_ref 156418 // Disciplina
+  class_ref 156546 // HorarioFuncionamento
+  class_ref 156674 // Titulo
+  class_ref 156802 // Cargo
+end
+end

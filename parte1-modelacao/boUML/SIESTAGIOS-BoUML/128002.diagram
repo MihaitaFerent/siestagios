@@ -1,0 +1,279 @@
+format 224
+
+classcanvas 128002 class_ref 128002 // Utilizador
+  classdiagramsettings show_members_full_definition yes show_members_stereotype yes member_max_width 0 end
+  xyz 1141.36 72.72 2000
+end
+classcanvas 128130 class_ref 128130 // Aluno
+  classdiagramsettings show_members_full_definition yes show_members_stereotype yes member_max_width 0 end
+  xyz 1142.1 257 2000
+end
+classcanvas 128258 class_ref 128258 // Formador
+  classdiagramsettings member_max_width 0 end
+  xyz 1666.42 92.68 2000
+end
+classcanvas 128386 class_ref 128386 // Administrativo
+  classdiagramsettings member_max_width 0 end
+  xyz 614.26 106.32 2000
+end
+classcanvas 128898 class_ref 128514 // Turma
+  classdiagramsettings show_members_full_definition yes show_members_stereotype yes member_max_width 0 end
+  xyz 1209.76 597.16 2000
+end
+classcanvas 129282 class_ref 128642 // Curso
+  classdiagramsettings show_members_full_definition yes show_members_stereotype yes member_max_width 0 end
+  xyz 1365.96 422.36 2000
+end
+classcanvas 130562 class_ref 128770 // Estagio
+  classdiagramsettings member_max_width 0 end
+  xyz 1321.04 958.92 2000
+end
+classcanvas 130690 class_ref 128898 // Estabelecimento
+  classdiagramsettings member_max_width 0 end
+  xyz 428.78 545.18 2000
+end
+classcanvas 132226 class_ref 129026 // Empresa
+  classdiagramsettings member_max_width 0 end
+  xyz 412.94 242.88 2000
+end
+classcanvas 132354 class_ref 129154 // ramoDeAtividade
+  classdiagramsettings member_max_width 0 end
+  xyz 847.76 286.38 2000
+end
+classcanvas 134146 class_ref 129410 // Produto
+  classdiagramsettings member_max_width 0 end
+  xyz 452.52 847.96 2000
+end
+classcanvas 134658 class_ref 129666 // Responsavel
+  classdiagramsettings member_max_width 0 end
+  xyz 783.9 979.22 2000
+end
+classcanvas 135042 class_ref 129794 // Ano
+  classdiagramsettings member_max_width 0 end
+  xyz 993.08 472.24 2000
+end
+classcanvas 135554 class_ref 129922 // Disponibilidade
+  classdiagramsettings member_max_width 0 end
+  xyz 725.62 390.36 2000
+end
+classcanvas 135810 class_ref 136450 // Localidade
+  classdiagramsettings member_max_width 0 end
+  xyz 23.86 290.54 2000
+end
+classcanvas 136578 class_ref 142978 // MediaEstabelecimento
+  classdiagramsettings member_max_width 0 end
+  xyz 829.96 558.76 2000
+end
+classcanvas 136834 class_ref 149506 // Zona
+  classdiagramsettings member_max_width 0 end
+  xyzwh 75.96 492.12 2000 164 71
+end
+classcanvas 137090 class_ref 149634 // Transporte
+  classdiagramsettings member_max_width 0 end
+  xyz 99.32 758.8 2000
+end
+classcanvas 137218 class_ref 149762 // Linha
+  classdiagramsettings member_max_width 0 end
+  xyz 64.14 1073.98 2000
+end
+classcanvas 137474 class_ref 149890 // MeioDeTransporte
+  classdiagramsettings member_max_width 0 end
+  xyz 29.18 906.56 2000
+end
+classcanvas 140802 class_ref 156418 // Disciplina
+  classdiagramsettings member_max_width 0 end
+  xyz 1410.76 193 2000
+end
+classcanvas 141314 class_ref 156546 // HorarioFuncionamento
+  classdiagramsettings member_max_width 0 end
+  xyz 196.92 581.98 2000
+end
+classcanvas 143362 class_ref 156674 // Titulo
+  classdiagramsettings member_max_width 0 end
+  xyz 383 984.68 2000
+end
+classcanvas 143490 class_ref 156802 // Cargo
+  classdiagramsettings member_max_width 0 end
+  xyz 363.12 1116.56 2000
+end
+relationcanvas 128514 relation_ref 128002 // <generalisation>
+  decenter_end 508
+  from ref 128130 z 2001 to ref 128002
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 128642 relation_ref 128130 // <generalisation>
+  decenter_end 545
+  from ref 128258 z 2001 to ref 128002
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 128770 relation_ref 128258 // <generalisation>
+  decenter_end 550
+  from ref 128386 z 2001 to ref 128002
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 132098 relation_ref 129154 // <association>
+  decenter_begin 702
+  from ref 128130 z 2001 to point 1299.92 452.68
+  line 140162 z 2001 to ref 129282
+  no_role_a no_role_b
+  multiplicity_a_pos 1342 459 3000 multiplicity_b_pos 1284 351 3000
+end
+relationcanvas 132610 relation_ref 129282 // Empresa_ramoDeAtividade
+  from ref 132226 z 2001 label "Empresa_ramoDeAtividade" italic max_width 255 xyz 665 290 2001 to ref 132354
+  no_role_a no_role_b
+  multiplicity_a_pos 804 327 3000 multiplicity_b_pos 657 327 3000
+end
+relationcanvas 134402 relation_ref 129666 // EstabelecimentoProduto
+  from ref 130690 z 2001 label "EstabelecimentoProduto" italic max_width 255 xyz 407 775 2001 to ref 134146
+  no_role_a no_role_b
+  multiplicity_a_pos 542 825 3000 multiplicity_b_pos 542 744 3000
+end
+relationcanvas 135170 relation_ref 129922 // <association>
+  decenter_end 685
+  from ref 128898 z 2001 to point 1114.72 628.6
+  line 139906 z 2001 to ref 135042
+  no_role_a no_role_b
+  multiplicity_a_pos 1089 528 3000 multiplicity_b_pos 1189 638 3000
+end
+relationcanvas 135426 relation_ref 130050 // <association>
+  decenter_end 865
+  from ref 135042 z 2001 to point 618.4 488.8
+  line 138114 z 2001 to ref 132226
+  no_role_a no_role_b
+  multiplicity_a_pos 599 404 3000 multiplicity_b_pos 967 502 3000
+end
+relationcanvas 135938 relation_ref 136578 // EmpresaLocalidade
+  from ref 135810 z 2001 label "EmpresaLocalidade" italic max_width 255 xyz 286 305 2001 to ref 132226
+  no_role_a no_role_b
+  multiplicity_a_pos 366 329 3000 multiplicity_b_pos 301 330 3000
+end
+relationcanvas 136066 relation_ref 136706 // <association>
+  decenter_begin 268
+  decenter_end 736
+  from ref 130690 z 2001 to point 492.48 473
+  line 138498 z 2001 to point 217.48 470.24
+  line 138242 z 2001 to ref 135810
+  no_role_a no_role_b
+  multiplicity_a_pos 198 366 3000 multiplicity_b_pos 451 523 3000
+end
+relationcanvas 136194 relation_ref 136834 // <association>
+  decenter_begin 583
+  from ref 132226 z 2001 to ref 130690
+  no_role_a no_role_b
+  multiplicity_a_pos 517 529 3000 multiplicity_b_pos 510 404 3000
+end
+relationcanvas 136322 relation_ref 143362 // <association>
+  from ref 130562 z 2001 to ref 134658
+  no_role_a no_role_b
+  multiplicity_a_pos 1038 1059 3000 multiplicity_b_pos 1292 1062 3000
+end
+relationcanvas 136450 relation_ref 143490 // <association>
+  decenter_end 474
+  from ref 135042 z 2001 to point 1076.76 635.04
+  line 137986 z 2001 to ref 130690
+  no_role_a no_role_b
+  multiplicity_a_pos 698 644 3000 multiplicity_b_pos 1056 527 3000
+end
+relationcanvas 136962 relation_ref 150018 // <association>
+  from ref 135810 z 2001 to ref 136834
+  no_role_a no_role_b
+  multiplicity_a_pos 137 470 3000 multiplicity_b_pos 133 366 3000
+end
+relationcanvas 137346 relation_ref 150146 // ZonaTransporte
+  from ref 136834 z 2001 label "ZonaTransporte" italic max_width 255 xyz 57 648 2001 to ref 137090
+  no_role_a no_role_b
+  multiplicity_a_pos 142 738 3000 multiplicity_b_pos 126 568 3000
+end
+relationcanvas 137602 relation_ref 150274 // <association>
+  from ref 137090 z 2001 to ref 137474
+  no_role_a no_role_b
+  multiplicity_a_pos 136 884 3000 multiplicity_b_pos 133 816 3000
+end
+relationcanvas 137730 relation_ref 150402 // MeioDeTransporteLinha
+  from ref 137474 z 2001 label "MeioDeTransporteLinha" italic max_width 255 xyz 161 1013 2001 to ref 137218
+  no_role_a no_role_b
+  multiplicity_a_pos 119 1051 3000 multiplicity_b_pos 136 981 3000
+end
+relationcanvas 139266 relation_ref 156930 // <association>
+  from ref 130562 z 2001 to point 1790.64 1053.6
+  line 140290 z 2001 to ref 128258
+  no_role_a no_role_b
+  multiplicity_a_pos 1756 168 3000 multiplicity_b_pos 1547 1063 3000
+end
+relationcanvas 139394 relation_ref 157058 // EstagioAluno
+  decenter_begin 592
+  decenter_end 250
+  from ref 128130 z 2001 label "EstagioAluno" italic max_width 255 xyz 1474 296 2001 to point 1661.96 314.72
+  line 140418 z 2001 to point 1673 1006.36
+  line 140674 z 2001 to ref 130562
+  no_role_a no_role_b
+  multiplicity_a_pos 1547 1018 3000 multiplicity_b_pos 1374 318 3000
+end
+relationcanvas 139522 relation_ref 157186 // <association>
+  decenter_begin 731
+  decenter_end 128
+  from ref 130690 z 2001 to point 940.64 687.88
+  line 141826 z 2001 to point 945.24 925.84
+  line 141954 z 2001 to point 1170.24 925.84
+  line 142082 z 2001 to point 1171.16 983.2
+  line 142210 z 2001 to ref 130562
+  no_role_a no_role_b
+  multiplicity_a_pos 1292 995 3000 multiplicity_b_pos 709 693 3000
+end
+relationcanvas 140930 relation_ref 157314 // FormadorDisciplina
+  decenter_end 224
+  from ref 140802 z 2001 label "FormadorDisciplina" italic max_width 255 xyz 1646 229 2001 to point 1711.96 227.68
+  line 143874 z 2001 to ref 128258
+  no_role_a no_role_b
+  multiplicity_a_pos 1692 168 3000 multiplicity_b_pos 1639 236 3000
+end
+relationcanvas 141442 relation_ref 157442 // EstabelecimentoHorario
+  decenter_end 782
+  from ref 141314 z 2001 label "EstabelecimentoHorario" italic max_width 255 xyz 219 713 2001 to point 277.68 695.24
+  line 141570 z 2001 to ref 130690
+  no_role_a no_role_b
+  multiplicity_a_pos 398 702 3000 multiplicity_b_pos 248 675 3000
+end
+relationcanvas 142338 relation_ref 157570 // <composition>
+  from ref 129282 z 2001 to point 1485.04 629.52
+  line 142466 z 2001 to ref 128898
+  no_role_a no_role_b
+  multiplicity_a_pos 1423 639 3000 multiplicity_b_pos 1465 497 3000
+end
+relationcanvas 142978 relation_ref 157698 // <composition>
+  decenter_begin 736
+  from ref 130690 z 2001 to point 624.92 798
+  line 143106 z 2001 to point 891.56 801.76
+  line 143234 z 2001 to ref 134658
+  no_role_a no_role_b
+  multiplicity_a_pos 861 961 3000 multiplicity_b_pos 601 744 3000
+end
+relationcanvas 143618 relation_ref 157826 // ResponsavelTitulo
+  decenter_end 314
+  from ref 143362 z 2001 label "ResponsavelTitulo" italic max_width 255 xyz 627 1006 2001 to ref 134658
+  no_role_a no_role_b
+  multiplicity_a_pos 739 1033 3000 multiplicity_b_pos 592 1034 3000
+end
+relationcanvas 143746 relation_ref 157954 // ResponsavelCargo
+  decenter_begin 451
+  decenter_end 560
+  from ref 143490 z 2001 to point 915.64 1147.08
+  line 144002 z 2001 label "ResponsavelCargo" italic max_width 255 xyz 705 1158 2001 to ref 134658
+  no_role_a no_role_b
+  multiplicity_a_pos 880 1125 3000 multiplicity_b_pos 628 1154 3000
+end
+relationcanvas 144130 relation_ref 164482 // <aggregation>
+  decenter_begin 470
+  decenter_end 194
+  from ref 128130 z 2001 to ref 128898
+  no_role_a no_role_b
+  multiplicity_a_pos 1203 575 3000 multiplicity_b_pos 1220 350 3000
+end
+line 135682 -_-_
+  from ref 135554 z 2002 to ref 135426
+line 136706 -_-_ decenter_begin 531 decenter_end 569
+  from ref 136578 z 2002 to ref 136450
+end
