@@ -75,11 +75,10 @@ O protótipo tem três perfis:
 ## Notas
 
 - Projeto académico: o protótipo não tem autenticação real, guarda passwords em texto simples e constrói as queries SQL por concatenação (vulnerável a SQL injection). Serve para demonstrar a base de dados, não para uso em produção.
-- Em `pesquisa_de_dados.sql`, a view `V2` tem um erro de escrita (`frima` em vez de `firma`); a versão correta está nas views do backup `bd2526.sql`.
 - Os dados nos ficheiros SQL são todos de teste.
 
 ## Autores
 
-Adrien Maxinese, Afonso da Cota Bonito e Mihaita Danut Ferent.
+Afonso da Cota Bonito e Mihaita Danut Ferent.
 
 Docentes: Bráulio Alexandre Barreira Alturas e José Rafael Moita Coelho.
